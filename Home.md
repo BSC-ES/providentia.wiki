@@ -1,6 +1,6 @@
 # Home
 
-![providentia](uploads/6e17102c25a4548563c13de884e68bcb/providentia.png)
+![providentia](https://github.com/user-attachments/assets/fbe117c0-8eb2-4150-bfe4-2701f7ce9d22)
 
 ## Description
 
